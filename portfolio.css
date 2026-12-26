@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* start Navbar */
+.div1 {
+    position: sticky;
+    top: 0;
+    background-image: linear-gradient(red, orange);
+    border-bottom: solid;
+    height: 100px;
+    padding: 0 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.port {
+    font-style: italic;
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-family: sans-serif;
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+}
+
+/* end Navbar */
+
+/* start homepage */
+#div2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 100px;
+    min-height: 100vh;
+    background-color: midnightblue;
+    color: white;
+}
+
+.heading1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.heading2 {
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+#photo {
+    height: 650px;
+    width: auto;
+}
+
+#button1 {
+    height: 70px;
+    width: 280px;
+    border-radius: 40px;
+    background-color: red;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+#button1:hover {
+    transform: translateY(-5px);
+}
+/* end homepage */
+
+/* start about me */
+#div3 {
+    background-color: black;
+    color: white;
+    padding: 70px 200px;
+    text-align: center;
+}
+
+.heading3 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#div3 p {
+    font-size: 18px;
+    font-family: sans-serif;
+    margin-top: 40px;
+    color: lightgray;
+}
+
+/* end about me */
+
+/* start skills */
+#div4 {
+    background-color: darkslateblue;
+    color: white;
+    padding: 100px;
+    text-align: center;
+}
+
+#div4 h1 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.skills-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background-color: rgb(15, 23, 42);
+    padding: 30px 30px;
+    border-radius: 15px;
+    width: 200px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.stars {
+    color: gold;
+    font-size: 20px;
+}
+/* end skills */
+
+/* start projects */
+#div5 {
+    background-color: darkslateblue;
+    color: white;
+    padding: 100px;
+    text-align: center;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.projects-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: midnightblue;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+}
+
+.name {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.text {
+    font-size: 16px;
+    color: lightgray;
+    margin-bottom: 15px;
+    font-family: sans-serif;
+}
+
+.button1 {
+    height: 40px;
+    width: 120px;
+    border-radius: 20px;
+    background-color: red;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.button1:hover {
+    transform: translateY(-3px);
+}
+/* end projects */
+
+/* start contact */
+#div6 {
+    background-color: black;
+    color: white;
+    padding: 100px;
+    text-align: center;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.contact-box {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.contact-info {
+    width: 350px;
+}
+
+.text {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.contact-form {
+    width: 750px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+ .button2 {
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: red;
+    color: white;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+/* end contanct */
+
+/* start footer */
+#div7 {
+    background-color: black;
+    color: white;
+    padding: 30px 50px;
+    text-align: center;
+}
+
+.footer-text {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: sans-serif;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    color: red;
+    transform: translateY(-2px);
+}
